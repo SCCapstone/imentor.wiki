@@ -1,0 +1,3 @@
+Week 1 (9-3-15)
+
+We had our first meeting and took our first steps delegating responsibilities and planning. I have been assigned responsibilities in analyzing the project and conducting research. We have determined a serviceable understanding of PHP would be advantageous for the project, so I plan to begin learning the basics as soon as possible. We will make further concrete goals and identify specific areas to research after we meet with the client and have a deeper understanding of the client needs. I have also created a slack group for communication, as well as recommended a Facebook group to bolster our communication capabilities (since most people check Facebook daily). The group has been made and is being used.
