@@ -1,4 +1,4 @@
-# **Project Specifications**
+# **Project Description**
 
 ### **Overall Goals**
 
