@@ -1,4 +1,8 @@
-**September 3rd 2015**
+### **September 10 2015**
+
+Held meeting with client 9/9. Scheduled next meeting for 9/14 to sketch design and forward information to client. Client prefers using microsoft technologies for sustainability of the project in the future. Starting researching C# and HTML5. Client requests wireframe mock up for milestone 5, wiki persona pages to be added this weekend. Communicated information through facebook.
+
+### **September 3rd 2015**
 
 
 First meeting was held September 2nd and communication lines were established through email, creating a Facebook group and a slack channel. Positions were delegated and meeting times discussed. I contacted Vidal as team captain for repository creation and did some research on the client through the project proposal page and the video included. It appears that the students are using Chrome books which might be district issued? First client meeting will be set up ASAP and best days of meeting have been discussed as Ryan expressed interest in going to have a better idea of where to start in this platform. Hoping to meet with client ASAP so research can begin in earnest. Videos need to be watched before the client meeting and will hit this goal this weekend.
