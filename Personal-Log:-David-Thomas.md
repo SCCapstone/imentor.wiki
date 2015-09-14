@@ -1,4 +1,4 @@
-**Week of 8/30/15:** 
+**Week of 9/6/15:** 
 * 2 members met with the client to get a clearer understanding of the requirements.  
 * Whole team met with the professor.
 
