@@ -1,9 +1,9 @@
 USER PERSONAE ROUGH DRAFT
 
 ![](http://i.huffpost.com/gen/1710514/images/o-MATH-TEACHER-facebook.jpg)
-**Name:** Allison
-**Age:** 41
-**Occupation:** Teacher
+Name: Allison
+Age: 41
+Occupation:Teacher
 
 Background: Allison is a married mother of two, and a veteran elementary school teacher who is very familiar with what works in the classroom with students. It isn't that Allison doesn't believe in adaptation (she's used a lot of techniques over the years), but she is skeptical about the new program, believing it could cause more headache than good. Allison in particular wants to be able to learn the program quickly, and never feel lost in the interface. She also wants to be able to monitor her students activities to make sure they stay on track, and she insists on maintaining communication with all the registered mentors to make sure they are also doing what they are supposed to do. At the end of the day, Allison is satisfied if she can maintain the same level of control in the app as in the classroom and see excitement and enthusiasm in her students as they explore their interests.
 
