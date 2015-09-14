@@ -17,5 +17,6 @@ Bio: Stanley is a bit of a class clown, but notably does very well in school whe
 Name: Heather
 Age: 25
 Occupation: Business Grad Student
+![](http://phonedoctorz.com/wp-content/uploads/2014/10/iStock_Business-Woman-Transparent-BG.png)
 
 Bio: Heather is an ambitious young lady who recently completed her Bachelor's Degree in Business and Finance. She had originally planned on immediately entering the workforce after graduation, but realized the job market is fiercely competitive right now. Being resourceful and not one to give up on success, Heather researched some ways to bolster her resume and she decided some volunteer service as a mentor would make her stand out from the crowd. Heather is good with kids, as she used to babysit in high school and spends a lot of time with her nieces and nephews when she has free time. Heather is also good with computers, and took a few classes on some specific software platforms in her undergraduate program. One thing that thoroughly bothers Heather though, is bad organization. Heather wants easy access to a calendar for scheduling meetings, and would like it even more if she could sync that calendar with her personal one with ease. At the end of the day, Heather is satisfied with a program that's clean, organized, and professional looking.
