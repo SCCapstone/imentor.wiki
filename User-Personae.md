@@ -1,6 +1,6 @@
 USER PERSONAE ROUGH DRAFT
 
-![](http://ramirezgroup.com/wp-content/uploads/2014/08/teachers.jpg)
+![](http://i.huffpost.com/gen/1710514/images/o-MATH-TEACHER-facebook.jpg)
 Name: Allison
 Age: 41
 Occupation: Teacher
