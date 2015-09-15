@@ -1,6 +1,3 @@
-USER PERSONAE ROUGH DRAFT
-
-
 **Name: Allison**
 **Age: 41**
 **Occupation:Teacher**
