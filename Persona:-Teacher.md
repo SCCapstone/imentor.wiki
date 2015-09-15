@@ -1,6 +1,9 @@
 **Name: Allison**
+
 **Age: 41**
+
 **Occupation:Teacher**
+
 ![](http://i.huffpost.com/gen/1710514/images/o-MATH-TEACHER-facebook.jpg)
 
 **Background:** Allison is a married mother of two, and a veteran elementary school teacher who is very familiar with what works in the classroom with students. She has been teaching for 20 years and enjoys her students. Allison is very active on the weekends often enjoying camping trips with her family. Allison is also an excellent bargin hunter valuing thrift and practicality throughout her life.
