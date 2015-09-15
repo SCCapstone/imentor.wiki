@@ -1,1 +1,1 @@
-Welcome to the imentor wiki!
+Welcome to the iMentor wiki!
