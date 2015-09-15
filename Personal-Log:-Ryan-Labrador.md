@@ -1,6 +1,6 @@
 **Week of 09/13/15**
-* Attended group meeting
-* Drew rough designs for UI
+* Attended group meeting.
+* Drew rough designs for UI.
 
 **Week of 09/06/15**
 * Attended our first meeting with client.
