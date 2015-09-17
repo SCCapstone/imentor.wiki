@@ -1,4 +1,8 @@
-Week 2 (9-13-15)
+Week 3 (9-17-15)
+
+We met up and discussed, as well as drew out, our rough design. The design has been posted and we are beginning the wireframe detail design on Mockflow. I put together the three fundamental personas we are developing for, and the group added some extra detail where necessary. Feedback on my characters was positive, and they were retained. It has been confirmed that development be on will be on Microsoft platforms. We will be using the Visual Studio IDE and hosting with Azure.
+
+Week 2 (9-12-15)
 
 We had two reps from the group meet with the client, and the entire group meet with Prof. Vidal. Going forward, we have a much clearer idea of what we need to research and what the final product will need to accomplish. Next time we meet as a group, we'll be creating a rough design.
 
