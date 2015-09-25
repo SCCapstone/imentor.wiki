@@ -1,3 +1,7 @@
+Week 4 (9-25-15)
+
+I have completed an SQL tutorial on codecademy.com, and installed Microsoft Visual Studio Code, which is a version of Visual Studio that is Mac compatible. I still need to verify that it will suit our needs (we will confirm this next time we meet as a group). We are still working on the detail design via Mockflow.
+
 Week 3 (9-17-15)
 
 We met up and discussed, as well as drew out, our rough design. The design has been posted and we are beginning the wireframe detail design on Mockflow. I put together the three fundamental personas we are developing for, and the group added some extra detail where necessary. Feedback on my characters was positive, and they were retained. It has been confirmed that development be on will be on Microsoft platforms. We will be using the Visual Studio IDE and hosting with Azure.
