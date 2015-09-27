@@ -14,3 +14,22 @@ Page for new listing, it should be easy for teacher to input information includi
 ![](https://cloud.githubusercontent.com/assets/13969253/10090879/7b8c2a4a-6302-11e5-848d-12a8515a1bff.png)
 
 This is the editing page where a teacher can find a pre-existing listing and change times, commitment, expert as needed. Also listings can be removed here.
+
+### Student View
+![](https://cloud.githubusercontent.com/assets/13969253/10120483/5601da12-6489-11e5-9da8-ef1f9d48aaa0.png)
+
+This is the student view. As requested it should just have a viewing screen and button to accept hangout. Banner at the top should contain graphic.
+
+### Mentor View
+
+![](https://cloud.githubusercontent.com/assets/13969253/10120484/5af7589e-6489-11e5-994b-ad55a5b9ea22.png)
+
+Profile for a mentor, includes picture and biography. 
+
+![](https://cloud.githubusercontent.com/assets/13969253/10120485/61546aba-6489-11e5-9072-0467bd1ef78c.png)
+
+Listing section for opportunities that mentor can apply for or see more detail. 
+
+![](https://cloud.githubusercontent.com/assets/13969253/10120486/63d95200-6489-11e5-87e2-e295faf256fe.png)
+
+Feedback screen where mentor can see feedback from previous sessions or reasons for denial of mentoring position (filled, changed project etc).
