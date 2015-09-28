@@ -35,9 +35,13 @@ Listing section for opportunities that mentor can apply for or see more detail.
 Feedback screen where mentor can see feedback from previous sessions or reasons for denial of mentoring position (filled, changed project etc).
 
 
+### Desktop Friendly
 ![](https://cloud.githubusercontent.com/assets/6343448/10139887/13bf22f4-65d3-11e5-9ca7-506f647cb30b.png)
+
 A more desktop friendly version of the teacher's web pages.  Using the database, we can easily use data across different web pages.  The 'Home' page will contain detailed information about available requests/projects.  This information will also be stored on the Calendar.  Teacher's can add/edit requests.
 
 
+### Color Scheme
 ![](https://cloud.githubusercontent.com/assets/6343448/10146365/81268738-65f6-11e5-9b94-1bdf60737266.png)
+
 Possible color scheme.  We want to use something that is not too formal and has can be appealing to both adults and children. Exactly how these colors will be implemented is still to be determined.
