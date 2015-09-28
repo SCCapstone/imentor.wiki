@@ -1,8 +1,8 @@
-### Teacher View
+### Login
 ![](https://cloud.githubusercontent.com/assets/13969253/10090872/6d9e3626-6302-11e5-8d24-82d518a08074.png)
 
 Simple login screen with logo in the center for the app, the top left corner includes a listing page if a mentor wants to just view jobs and requirements before registering
-
+### Teacher View
 ![](https://cloud.githubusercontent.com/assets/13969253/10090874/760b9a38-6302-11e5-8dd4-886613152cc7.png)
 
 This dashboard is the hub for the teacher view to include schedules and listings. The tab top design makes navigating to other pages simple.
