@@ -7,7 +7,7 @@ Simple login screen with logo in the center for the app, the top left corner inc
 
 This dashboard is the hub for the teacher view to include schedules and listings. The tab top design makes navigating to other pages simple.
 
-![](https://cloud.githubusercontent.com/assets/13969253/10090875/7a0d1f94-6302-11e5-8b11-a263293c9049.png)
+![](https://cloud.githubusercontent.com/assets/13969253/10150390/346fb376-660d-11e5-9d9e-3583a09ba9bc.png)
 
 Page for new listing, it should be easy for teacher to input information including drop downs for mentor need and time commitment and a text box to provide a more detailed description.
 
