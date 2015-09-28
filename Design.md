@@ -1,5 +1,5 @@
 ### Login
-![](https://cloud.githubusercontent.com/assets/13969253/10090872/6d9e3626-6302-11e5-8d24-82d518a08074.png)
+![](https://cloud.githubusercontent.com/assets/13969253/10146505/3ad27624-65f7-11e5-9e34-d6d8e32735ee.png)
 
 Simple login screen with logo in the center for the app, the top left corner includes a listing page if a mentor wants to just view jobs and requirements before registering
 ### Teacher View
