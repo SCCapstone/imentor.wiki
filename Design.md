@@ -44,4 +44,4 @@ A more desktop friendly version of the teacher's web pages.  Using the database,
 ### Color Scheme
 ![](https://cloud.githubusercontent.com/assets/6343448/10146365/81268738-65f6-11e5-9b94-1bdf60737266.png)
 
-Possible color scheme.  We want to use something that is not too formal and has can be appealing to both adults and children. Exactly how these colors will be implemented is still to be determined.
+Possible color scheme.  We want to use something that is not too formal and can be appealing to both adults and children. Exactly how these colors will be implemented is still to be determined.
