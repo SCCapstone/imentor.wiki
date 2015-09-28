@@ -1,3 +1,6 @@
+**Week of 9/20/15:** 
+* Worked on detailed designs using MockFlow
+
 **Week of 9/13/15:** 
 * Worked on rough designs
 * Started learning the software
