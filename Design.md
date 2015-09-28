@@ -38,7 +38,7 @@ Feedback screen where mentor can see feedback from previous sessions or reasons 
 ### Desktop Friendly
 ![](https://cloud.githubusercontent.com/assets/6343448/10139887/13bf22f4-65d3-11e5-9ca7-506f647cb30b.png)
 
-A more desktop friendly version of the teacher's web pages.  Using the database, we can easily use data across different web pages.  The 'Home' page will contain detailed information about available requests/projects.  This information will also be stored on the Calendar.  Teacher's can add/edit requests. Mentors can view requests/projects and once they have passed a background check, will be able to apply to requests/projects.  Students will only be able to view requests/projects.
+A more desktop friendly version of the teacher's web pages.  Using the database, we can easily use data across different web pages.  The 'Home' page will contain detailed information about available requests/projects.  This information will also be accessible on the Calendar.  Teacher's can add/edit requests. Mentors can view requests/projects and once they have passed a background check, will be able to apply to requests/projects.  Students will only be able to view requests/projects.
 
 
 ### Color Scheme
