@@ -1,44 +1,30 @@
+We decided to show the Teacher's view of the website since it will contain everything that the mentors see.  For a mentor login, we will disable components the mentors should not have access to.  
+
 ### Login
-![](https://cloud.githubusercontent.com/assets/13969253/10146551/894249a6-65f7-11e5-8da9-3e767d79665c.png)
+![](https://cloud.githubusercontent.com/assets/6343448/10153444/5e57ef4c-662a-11e5-975d-ba920ce832aa.png)
+There will be to types of login.  Mentors and Teachers need to be able to view listings without being logged in.
+The second is a simple login screen with logo in the center for the app.  More mobile friendly
 
-Simple login screen with logo in the center for the app, the top left corner includes a listing page if a mentor wants to just view jobs and requirements before registering
 ### Teacher View
-![](https://cloud.githubusercontent.com/assets/13969253/10090874/760b9a38-6302-11e5-8dd4-886613152cc7.png)
+![](https://cloud.githubusercontent.com/assets/6343448/10153446/5e59f8be-662a-11e5-8e31-54a7c5edbaa6.png)
 
-This dashboard is the hub for the teacher view to include schedules and listings. The tab top design makes navigating to other pages simple.
+This is a sample of what the teacher will see.  A tabular design will allow easy access on PC and Mobile.
 
-![](https://cloud.githubusercontent.com/assets/13969253/10150390/346fb376-660d-11e5-9d9e-3583a09ba9bc.png)
+![](https://cloud.githubusercontent.com/assets/6343448/10153443/5e575938-662a-11e5-9739-03792327c137.png)
 
-Page for new listing, it should be easy for teacher to input information including drop downs for mentor need and time commitment and a text box to provide a more detailed description.
-
-![](https://cloud.githubusercontent.com/assets/13969253/10090879/7b8c2a4a-6302-11e5-848d-12a8515a1bff.png)
-
-This is the editing page where a teacher can find a pre-existing listing and change times, commitment, expert as needed. Also listings can be removed here.
+Page for new listing, it should be easy for teacher to input information including drop downs for mentor need and time commitment and a text box to provide a more detailed description.  Can be accessed on both the Home and Calendar page.
 
 ### Student View
-![](https://cloud.githubusercontent.com/assets/13969253/10120483/5601da12-6489-11e5-9da8-ef1f9d48aaa0.png)
+![](https://cloud.githubusercontent.com/assets/6343448/10153447/5e59f616-662a-11e5-8917-431052753d2e.png)
 
-This is the student view. As requested it should just have a viewing screen and button to accept hangout. Banner at the top should contain graphic.
+This is the student view. As requested it should just have a viewing screen and button to accept hangout. 
 
 ### Mentor View
 
-![](https://cloud.githubusercontent.com/assets/13969253/10120484/5af7589e-6489-11e5-994b-ad55a5b9ea22.png)
+![](https://cloud.githubusercontent.com/assets/6343448/10153445/5e58dc5e-662a-11e5-9d41-be2a30052975.png)
 
-Profile for a mentor, includes picture and biography. 
-
-![](https://cloud.githubusercontent.com/assets/13969253/10120485/61546aba-6489-11e5-9072-0467bd1ef78c.png)
-
-Listing section for opportunities that mentor can apply for or see more detail. 
-
-![](https://cloud.githubusercontent.com/assets/13969253/10120486/63d95200-6489-11e5-87e2-e295faf256fe.png)
-
-Feedback screen where mentor can see feedback from previous sessions or reasons for denial of mentoring position (filled, changed project etc).
-
-
-### Desktop Friendly
-![](https://cloud.githubusercontent.com/assets/6343448/10139887/13bf22f4-65d3-11e5-9ca7-506f647cb30b.png)
-
-A more desktop friendly version of the teacher's web pages.  Using the database, we can easily use data across different web pages.  The 'Home' page will contain detailed information about available requests/projects.  This information will also be accessible on the Calendar.  Teacher's can add/edit requests. Mentors can view requests/projects and once they have passed a background check, will be able to apply to requests/projects.  Students will only be able to view requests/projects.
+Profile for a mentor, includes picture and biography. Listing section shows what projects the mentor is currently enrolled in.  Includes a button to create Hangout, for the teachers use only.
+Feedback screen where users can see what others thought about the Mentor allowing them to make better decisions for their students.
 
 
 ### Color Scheme
