@@ -1,3 +1,6 @@
+### September 28 2015
+Worked on wireframes previous week, started suggested tutorial, finished SQL basics tutorial. Consulted team members on designs, David revamped wireframes from previous models. 
+
 ### **September 16 2015**
 Attended group meeting 9/14. Collaborated with other members on design. Uploaded photos to wiki. Installed VS 2015 and Azure tools onto machine,figured out how to link student subscription, started tutorial. 
 ### **September 10 2015**
