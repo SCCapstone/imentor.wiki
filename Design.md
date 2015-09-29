@@ -19,12 +19,14 @@ Page for new listing, it should be easy for teacher to input information includi
 
 This is the student view. As requested it should just have a viewing screen and button to accept hangout. 
 
-### Mentor View
+### Mentor Profile
 
 ![](https://cloud.githubusercontent.com/assets/6343448/10153445/5e58dc5e-662a-11e5-9d41-be2a30052975.png)
 
 Profile for a mentor, includes picture and biography. Listing section shows what projects the mentor is currently enrolled in.  Includes a button to create Hangout, for the teachers use only.
 Feedback screen where users can see what others thought about the Mentor allowing them to make better decisions for their students.
+
+A student profile will look similar, without the feedback section.
 
 
 ### Color Scheme
