@@ -1,3 +1,7 @@
+Week 5 (10-1-15)
+
+I completed a few wireframe pages for the detail design, including the student page and a couple of the mentor pages. We are working on the color scheme and design goals.
+
 Week 4 (9-25-15)
 
 I have completed an SQL tutorial on codecademy.com, and installed Microsoft Visual Studio Code, which is a version of Visual Studio that is Mac compatible. I still need to verify that it will suit our needs (we will confirm this next time we meet as a group). We are still working on the detail design via Mockflow.
