@@ -1,3 +1,6 @@
+**Week of 9/27/15:** 
+* Continued tutorials.
+
 **Week of 9/20/15:** 
 * Worked on detailed designs using MockFlow
 * Continued tutorials.
