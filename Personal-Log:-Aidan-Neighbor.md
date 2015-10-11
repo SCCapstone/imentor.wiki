@@ -1,3 +1,6 @@
+### October 11 2015
+Worked further on tutorials as suggested from last meeting. Worked on requirements milestone. TBD meeting with client in light of current events, will email this upcoming week.
+
 ### September 28 2015
 Worked on wireframes previous week, started suggested tutorial, finished SQL basics tutorial. Consulted team members on designs, David revamped wireframes from previous models. Emailed wireframes to client for review as requested. Researched integrating google hangouts and calendar with ASP.NET
 
