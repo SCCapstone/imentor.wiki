@@ -1,3 +1,7 @@
+Week 6 (10-8-15)
+
+No specifics to note. We are however working on the requirements and will be having a meeting within a few days.
+
 Week 5 (10-1-15)
 
 I completed a few wireframe pages for the detail design, including the student page and a couple of the mentor pages. We are working on the color scheme and design goals.
