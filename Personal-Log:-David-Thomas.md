@@ -1,3 +1,6 @@
+**Week of 10/4/15:** 
+* Flood week, no work done.
+
 **Week of 9/27/15:** 
 * Continued tutorials.
 
