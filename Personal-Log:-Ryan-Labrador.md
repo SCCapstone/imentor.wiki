@@ -1,3 +1,6 @@
+**Week of 10/04/15**
+* Flood Week, nothing done.
+
 **Week of 09/27/15**
 * Performed ASP.NET tutorial provided Prof Vidal
 * Practiced using SQL Express database
