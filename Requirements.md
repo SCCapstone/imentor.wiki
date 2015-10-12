@@ -1,6 +1,22 @@
 ### Requirements
  
 **All references to figures are from Design Wiki
+## Teachers
+1. Login (top figure)
+2. Home Page
+3. Listing Page (teacher view top left)
+  *See, Create, Edit and Remove Listings
+  *Application page has date/time, description, subject area
+     *Application page has name and school listed 
+3. Student Roster view (Middle left teacher view)
+   * click on student tab
+   * listing of all student usernames/names
+ (Removing edit capabilities for teacher on student roster)
+4. Mentor Roster (Teacher view top right)
+  *list of names/expertise/email for scheduling purposes
+5. Calendar view (middle left)
+ *Pull up google calendar API
+ *Used for scheduling hangouts 
 
 ## Mentors
 0. View listings (account not needed)
@@ -31,20 +47,4 @@
 1. Login page include sign in with google+ button (top figure)
 2. View Hangout page (No buttons just view screen).
 
-## Teachers
-1. Login (top figure)
-2. Home Page
-3. Listing Page (teacher view top left)
-  *See, Create, Edit and Remove Listings
-  *Application page has date/time, description, subject area
-     *Application page has name and school listed 
-3. Student Roster view (Middle left teacher view)
-   * click on student tab
-   * listing of all student usernames/names
- (Removing edit capabilities for teacher on student roster)
-4. Mentor Roster (Teacher view top right)
-  *list of names/expertise/email for scheduling purposes
-5. Calendar view (middle left)
- *Pull up google calendar API
- *Used for scheduling hangouts 
 
