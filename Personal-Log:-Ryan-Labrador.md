@@ -1,3 +1,11 @@
+**Week of 09/27/15**
+* Performed ASP.NET tutorial provided Prof Vidal
+* Practiced using SQL Express database
+
+**Week of 09/20/15**
+* Researched more about Google Hangout and Calendar APIs
+* Performed ASP.NET tutorial provided by Matt
+
 **Week of 09/13/15**
 * Attended group meeting.
 * Drew rough designs for UI.
