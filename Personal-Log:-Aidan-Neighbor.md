@@ -1,3 +1,7 @@
+## Week of 10/12
+
+Had meeting to complete requirement milestone, set up client walkthrough for 10/19, set up next week meeting for architecture milestone. Watched capstone lectures. 
+
 ## Week of 10/4
 
 Watched videos/completed assessments MVA and finished technical issue with microsoft.
