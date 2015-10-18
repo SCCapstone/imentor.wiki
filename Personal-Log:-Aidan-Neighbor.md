@@ -1,3 +1,5 @@
+## Week of 10/18
+Create an ASP.NET web app in Azure App Service, Introduction to ASP.net MVC tutorials complete. Troubleshooting Getting started with ASP.NET MVC 5 tutorial (problem with SQL not being natively installed?).
 ## Week of 10/12
 
 Had meeting to complete requirement milestone, set up client walkthrough for 10/19, set up next week meeting for architecture milestone. Watched capstone lectures. 
