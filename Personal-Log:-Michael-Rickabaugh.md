@@ -1,3 +1,7 @@
+Week 7 (10-17-15)
+
+Set up Microsoft Visual Studio 2013 (our IDE) and Microsoft Azure on my computer. Started ASP.net tutorials. Discussed Architecture and various streamlining decisions for the project at this week's group meeting.
+
 Week 6 (10-8-15)
 
 No specifics to note. We are however working on the requirements and will be having a meeting within a few days.
