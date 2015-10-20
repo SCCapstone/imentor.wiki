@@ -1,3 +1,6 @@
+**Week of 10/11/15:** 
+* Began coding simple pages to use for examples.
+
 **Week of 10/4/15:** 
 * Flood week, no work done.
 
