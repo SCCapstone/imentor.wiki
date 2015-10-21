@@ -1,3 +1,20 @@
+### Oct 21
+
+Good detailed designs.
+
+For December demo:
+
+1. Deployed webapp.
+2. With accounts: teachers+mentors
+3. Setup a new Listing (Request For Mentor), its saved and viewable.
+4. Uses angular and bootstrap.
+
+For next meeting:
+
+* Source control milestone: Everyone push/pull/commit
+* Start coding
+* architecture document: first pass at schema
+
 ### Sep 23
 
 Rough designs done. 
