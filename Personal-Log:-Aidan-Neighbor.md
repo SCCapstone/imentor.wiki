@@ -1,5 +1,5 @@
-
-## Week of 10/18
+## Week of 10/26
+## Week of 10/19
 Create an ASP.NET web app in Azure App Service, Introduction to ASP.net MVC tutorials complete. Troubleshooting Getting started with ASP.NET MVC 5 tutorial (problem with SQL not being natively installed?). Figured out issue, correcting as of 10/19. Met with client for walkthrough, major changes made and will post to separate wiki. Held meeting for architecture milestone. 
 
 ## Week of 10/12
