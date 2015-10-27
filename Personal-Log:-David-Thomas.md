@@ -1,3 +1,6 @@
+**Week of 10/18/15:** 
+* Created log in using Google.
+
 **Week of 10/11/15:** 
 * Began coding simple pages to use for examples.
 
