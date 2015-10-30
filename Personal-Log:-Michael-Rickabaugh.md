@@ -1,3 +1,11 @@
+Week 9 (10-30-15)
+
+Got Github clone setup through Terminal, working on synchronization with Visual Studio 2013, had some errors. Executed the pull and push as prescribed by the milestone. We will be meeting about database mapping next week, preparing for that.
+
+Week 8 (10-23-15)
+
+No specifics to note. Prepping for Github milestone, will execute push/pull when we get the initial code up.
+
 Week 7 (10-17-15)
 
 Set up Microsoft Visual Studio 2013 (our IDE) and Microsoft Azure on my computer. Started ASP.net tutorials. Discussed Architecture and various streamlining decisions for the project at this week's group meeting.
