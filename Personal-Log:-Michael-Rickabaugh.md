@@ -4,7 +4,7 @@ Got Github clone setup through Terminal, working on synchronization with Visual 
 
 Week 8 (10-23-15)
 
-No specifics to note. Prepping for Github milestone, will execute push/pull when we get the initial code up.
+No specifics to note. Prepping for Github milestone, will execute push/pull when we get the initial code up. We have a basic shell of what we want to create.
 
 Week 7 (10-17-15)
 
