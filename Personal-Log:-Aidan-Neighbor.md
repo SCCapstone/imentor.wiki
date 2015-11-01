@@ -1,4 +1,5 @@
 ## Week of 10/26
+Finished troubleshooting tools, added GitHub integration into VS2015. Cloned repository, added name and pushed back to master branch. Next meeting set for 11/3, client walkthrough to be set before presentation to include meeting with school district members.
 ## Week of 10/19
 Create an ASP.NET web app in Azure App Service, Introduction to ASP.net MVC tutorials complete. Troubleshooting Getting started with ASP.NET MVC 5 tutorial (problem with SQL not being natively installed?). Figured out issue, correcting as of 10/19. Met with client for walkthrough, major changes made and will post to separate wiki. Held meeting for architecture milestone. 
 
