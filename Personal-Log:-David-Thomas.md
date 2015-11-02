@@ -1,3 +1,9 @@
+**Week of 11/1/15:** 
+* Helped team link up with Github repo.
+
+**Week of 10/25/15:** 
+* Got Github repo working and pushed/pulled successfully.
+
 **Week of 10/18/15:** 
 * Created log in using Google.
 
