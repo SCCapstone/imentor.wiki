@@ -1,3 +1,7 @@
+Week 10 (11-4-15)
+
+Discovered that Visual Studio 2013 would not be compatible with our group's needs, uninstalled and installed Visual Studio 2015. Appears to work with github. At this week's meeting we discussed the database structure. I have volunteered to help create a pin generation algorithm.
+
 Week 9 (10-30-15)
 
 Got Github clone setup through Terminal, working on synchronization with Visual Studio 2013, had some errors. Executed the pull and push as prescribed by the milestone. We will be meeting about database mapping next week, preparing for that.
