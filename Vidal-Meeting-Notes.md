@@ -6,6 +6,9 @@ Source control milestone done.
 
 App allows google logins, integrates bootstrap.
 
+For next meeting:
+
+* Demo
 
 ### Oct 21
 
