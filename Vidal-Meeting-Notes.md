@@ -1,3 +1,12 @@
+### Nov 4
+
+Ryan and Mike did not attend.
+
+Source control milestone done.
+
+App allows google logins, integrates bootstrap.
+
+
 ### Oct 21
 
 Good detailed designs.
