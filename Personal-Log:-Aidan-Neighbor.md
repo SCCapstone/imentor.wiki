@@ -1,4 +1,5 @@
 ## Week of 11/2
+Started working on adding components to mentor profile page view. 
 
 ## Week of 10/26
 Finished troubleshooting tools, added GitHub integration into VS2015. Cloned repository, added name and pushed back to master branch. Next meeting set for 11/3, client walkthrough to be set before presentation to include meeting with school district members.
