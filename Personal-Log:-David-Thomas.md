@@ -1,5 +1,6 @@
-**Week of 11/1/15:** 
+**Week of 11/8/15:** 
 * Helped team link up with Github repo.
+* Met on Tuesday to go over database schema.
 
 **Week of 10/25/15:** 
 * Got Github repo working and pushed/pulled successfully.
