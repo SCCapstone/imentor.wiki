@@ -1,4 +1,8 @@
 **Week of 11/8/15:** 
+* Worked on login bug
+* Worked on getting AngularJS working
+
+**Week of 11/1/15:** 
 * Helped team link up with Github repo.
 * Met on Tuesday to go over database schema.
 
