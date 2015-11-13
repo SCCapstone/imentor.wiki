@@ -1,5 +1,5 @@
 ## Week of 11/9
-Tested deployed page, found error sent to group. Working on refining mentor page and starting new listing and teacher page.
+Tested deployed page, found error sent to group. Removed mentor page since this is going to be listing of mentors, added bootstrap theme (needs more testing not showing). 
 
 ## Week of 11/2
 Started working on adding components to mentor profile page view. 
