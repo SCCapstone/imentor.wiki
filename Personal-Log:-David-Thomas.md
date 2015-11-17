@@ -1,5 +1,6 @@
 **Week of 11/15/15:** 
 * Got Angular working properly
+* Changed the pages to use Angular code
 
 **Week of 11/8/15:** 
 * Fixed login bug
