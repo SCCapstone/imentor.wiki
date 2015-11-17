@@ -1,3 +1,7 @@
+Week 11 (11-14-15)
+
+No specifics to note. Resolving an issue with Visual Studio's github extension (can push and pull but haven't shown up as a contributor). Will be discussing further work on the project at the next meeting.
+
 Week 10 (11-4-15)
 
 Discovered that Visual Studio 2013 would not be compatible with our group's needs, uninstalled and installed Visual Studio 2015. Appears to work with github. At this week's meeting we discussed the database structure. I have volunteered to help create a pin generation algorithm.
