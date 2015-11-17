@@ -1,3 +1,6 @@
+**Week of 11/15/15:** 
+* Got Angular working properly
+
 **Week of 11/8/15:** 
 * Fixed login bug
 * Worked on getting AngularJS working
