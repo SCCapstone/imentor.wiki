@@ -1,5 +1,5 @@
 **Week of 11/8/15:** 
-* Worked on login bug
+* Fixed login bug
 * Worked on getting AngularJS working
 
 **Week of 11/1/15:** 
