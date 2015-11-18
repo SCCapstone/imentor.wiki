@@ -1,3 +1,11 @@
+### Nov 18
+
+Demo: deployed app, can login and create/edit/view listings.
+
+Still need #2: teacher account.
+
+
+
 ### Nov 4
 
 Ryan and Mike did not attend.
@@ -18,7 +26,7 @@ For December demo:
 
 1. Deployed webapp.
 2. With accounts: teachers+mentors
-3. Setup a new Listing (Request For Mentor), its saved and viewable.
+3. Setup a new Listing (Request For Mentor), it's saved and viewable.
 4. Uses angular and bootstrap.
 
 For next meeting:
