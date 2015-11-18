@@ -4,8 +4,6 @@ Demo: deployed app, can login and create/edit/view listings.
 
 Still need #2: teacher account.
 
-
-
 ### Nov 4
 
 Ryan and Mike did not attend.
