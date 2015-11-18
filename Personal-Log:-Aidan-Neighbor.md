@@ -1,3 +1,7 @@
+## Week of 11/16
+
+Fixed angular and bootstrap communication problem, applied bootstrap theme and republished site. Fixed bootstrap and VS issue, held meeting on 11/17. Database was discussed and what was left to complete for the prototype.
+
 ## Week of 11/9
 Tested deployed page, found error sent to group. Removed mentor page since this is going to be listing of mentors, added bootstrap theme (needs more testing not showing). 
 
