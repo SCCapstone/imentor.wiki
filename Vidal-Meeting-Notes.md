@@ -2,7 +2,7 @@
 
 Demo: deployed app, can login and create/edit/view listings.
 
-Still need #2: teacher account.
+Mostly ready for demo. Still need #2: teacher account.
 
 ### Nov 4
 
