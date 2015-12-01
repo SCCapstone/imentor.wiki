@@ -1,7 +1,7 @@
 ### Requirements
- 
-**All references to figures are from Design Wiki
+
 ## Teachers
+![](https://cloud.githubusercontent.com/assets/6343448/10153444/5e57ef4c-662a-11e5-975d-ba920ce832aa.png)
 1. Login (top figure)
 2. Home Page
 3. Listing Page (teacher view top left)
@@ -43,8 +43,10 @@
 8. If mentor is unlocked, listing page displays ability to apply to "jobs"
 
 ## Students (see student heading)
-
+# This view has been scrapped after a new meeting with the client. Left for original document presentation but not need to implement this for the project
 1. Login page include sign in with google+ button (top figure)
 2. View Hangout page (No buttons just view screen).
+
+
 
 
