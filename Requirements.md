@@ -5,6 +5,7 @@
 1. Login (top figure)
 
 2. Home Page
+![](https://cloud.githubusercontent.com/assets/6343448/10153446/5e59f8be-662a-11e5-8e31-54a7c5edbaa6.png)
 3. Listing Page (teacher view top left)
 * See, Create, Edit and Remove Listings
 * Application page has date/time, description, subject area
