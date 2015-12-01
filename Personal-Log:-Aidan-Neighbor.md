@@ -1,3 +1,8 @@
+## Week of 11/30 
+Applied new cleaner bootstrap theme, reinstalled bootstrap into project, fixed bundleconfig file, republished website with new theme, added role manager changed authentication scheme to forms instead of anonymous.
+## Week of 11/23 
+Tried to set authentication mode from none to forms or windows, no success. Need this working in order to retrieve roles later for separate listings views
+
 ## Week of 11/16
 
 Fixed angular and bootstrap communication problem, applied bootstrap theme and republished site. Fixed bootstrap and VS issue, held meeting on 11/17. Database was discussed and what was left to complete for the prototype.
