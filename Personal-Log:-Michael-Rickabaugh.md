@@ -1,3 +1,7 @@
+Week 12 (11-21-15)
+
+Started working on converting Ryan's tables to AngularJS, re-reading up on Angular tutorials, etc, especially ones that concern interacting with databases.
+
 Week 11 (11-14-15)
 
 No specifics to note. Resolving an issue with Visual Studio's github extension (can push and pull but haven't shown up as a contributor). Will be discussing further work on the project at the next meeting.
