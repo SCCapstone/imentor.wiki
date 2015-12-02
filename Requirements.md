@@ -75,6 +75,19 @@
 
 ~~2. View Hangout page (No buttons just view screen).~~
 
+##Order of Implementation
+
+1. Create Login page - use google login
+2. Create listing page
+* ensure logged in = add/delete/edit listing for teacher role, just details and apply 
+* not logged in just details
+*when email address is registered with app, verification mechanism to ensure teacher or mentor needs to be in place
+
+3. Create separate teacher new listing page, ensure google hangout URL can be stored in form for teacher view only. 
+4. Create a PIN generation mechanism for teacher to display and distribute to students to join hangout
+5. Have a PIN input page that redirects to google hangouts
+6. Import profile page information from google. Mentor profile page top quarter will have photo and contact info, remainder is ongoing projects
+7. Teacher should be able to see mentor profile page, ensures hangout is with same individual as profile.
 
 
 
