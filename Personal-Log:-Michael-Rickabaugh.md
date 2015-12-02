@@ -1,4 +1,8 @@
-Week 12 (11-21-15)
+Week 13 (12-2-15)
+
+Aborted the conversion (we hit some issues and will reconvene on that next semester). Created a new directory in the file system called "App," with copies of all the controllers and services inside. This will help a lot in future versions of the site. As of today we have all decided that the app prototype is ready for demo, and I'm prepping for the presentation.
+
+Week 12 (11-22-15)
 
 Started working on converting Ryan's tables to AngularJS, re-reading up on Angular tutorials, etc, especially ones that concern interacting with databases.
 
