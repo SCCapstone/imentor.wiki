@@ -1,3 +1,11 @@
+**Week of 11/29/15:** 
+* Helped with getting current user pulled into site.
+* Helped with editing roles.
+
+**Week of 11/22/15:** 
+* Started work on converting entire site to Angular for next semester.
+* Thanksgiving break, not much else was done.
+
 **Week of 11/15/15:** 
 * Got Angular working properly
 * Changed the pages to use Angular code
