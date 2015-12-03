@@ -14,7 +14,7 @@
 * Worked on Azure website deployment.
 
 **Week of 10/25/15**
-*Worked on database design for listings and users.
+* Worked on database design for listings and users.
 
 **Week of 10/18/15**
 * Worked on detailed design.
