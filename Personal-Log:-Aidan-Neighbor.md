@@ -1,5 +1,5 @@
 ## Week of 11/30 
-Applied new cleaner bootstrap theme, reinstalled bootstrap into project, fixed bundleconfig file, republished website with new theme, added role manager changed authentication scheme to forms instead of anonymous. Held meeting, Ryan is working on roles, restructured and added to requirements document, reformatted architecture document.
+Applied new cleaner bootstrap theme, reinstalled bootstrap into project, fixed bundleconfig file, republished website with new theme, added role manager changed authentication scheme to forms instead of anonymous. Held meeting, Ryan is working on roles, restructured and added to requirements document, reformatted architecture document. Set up new meeting with VC3 and potentially Richland 2 for the 11th.
 
 ## Week of 11/23 
 Tried to set authentication mode from none to forms or windows, no success. Need this working in order to retrieve roles later for separate listings views
