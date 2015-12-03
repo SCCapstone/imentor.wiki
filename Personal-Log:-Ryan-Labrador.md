@@ -1,3 +1,27 @@
+
+
+**Week of 11/22/15**
+*Thanksgiving
+*Polished listings page and database table.
+
+**Week of 11/15/15**
+*Created listings page and database table.
+
+**Week of 11/8/15**
+*Research, Research, Research.
+
+**Week of 11/01/15**
+*Worked on Azure website deployment.
+
+**Week of 10/25/15**
+*Worked on database design for listings and users.
+
+**Week of 10/18/15**
+*Worked on detailed design.
+
+**Week of 10/11/15**
+*Research, Research, Research.
+
 **Week of 10/04/15**
 * Flood Week, nothing done.
 
