@@ -1,6 +1,6 @@
 ## Week of 1/11
 
-Contacted new member and coordinated schedules for biweekly meeting,  set up first in person group meeting for 1/20, Troy has been added to facebook group. Changed bootstrap theme to one that is more legible due to angular conversion, began working on google external login using angular.
+Contacted new member and coordinated schedules for biweekly meeting,  set up first in person group meeting for 1/20, Troy has been added to facebook group. Changed bootstrap theme to one that is more legible due to angular conversion, began working on google external login using angular. Researched third party unit testing for angular, shared with group.
 
 ## Week of 11/30 
 Applied new cleaner bootstrap theme, reinstalled bootstrap into project, fixed bundleconfig file, republished website with new theme, added role manager changed authentication scheme to forms instead of anonymous. Held meeting, Ryan is working on roles, restructured and added to requirements document, reformatted architecture document. Set up new meeting with VC3 and potentially Richland 2 for the 11th.
