@@ -1,3 +1,9 @@
+Week 1 (1-15-16)
+
+Helped our new member get briefed on what we're doing and got his personal computer set up with VMware, Windows, and Visual Studio 2015. Getting ready to create a pin generation system for the app.
+
+-----------------------------------------------------------------------------------------
+
 Week 13 (12-2-15)
 
 Aborted the conversion (we hit some issues and will reconvene on that next semester). Created a new directory in the file system called "App," with copies of all the controllers and services inside. This will help a lot in future versions of the site. As of today we have all decided that the app prototype is ready for demo, and I'm prepping for the presentation.
