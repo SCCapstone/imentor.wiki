@@ -1,5 +1,7 @@
 For bootstrap theme to publish. Bundleconfig.cs has to be set to copy if newer and make sure bootstrap-theme is included at the bottom of the bundle with the other files. Same path just -theme needs to be in there.
 
+Angular Tutorials
+http://www.hongkiat.com/blog/angularjs-tutorials-screencast/
 
 pin generation example
 
