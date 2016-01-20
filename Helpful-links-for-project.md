@@ -2,6 +2,8 @@ For bootstrap theme to publish. Bundleconfig.cs has to be set to copy if newer a
 
 Angular Tutorials
 http://www.hongkiat.com/blog/angularjs-tutorials-screencast/
+https://egghead.io/
+https://thinkster.io/
 
 pin generation example
 
