@@ -1,3 +1,10 @@
+**Week of 1/17/2016:** 
+* Continued working on Listings page.  Got some very basic filtering in and explored different avenues for achieving the visual style we want.
+
+**Week of 1/10/2016:** 
+* Added code converting most of the site into Angular. 
+* Start work on the new Listings page.
+
 **Week of 11/29/15:** 
 * Helped with getting current user pulled into site.
 * Helped with editing roles.
