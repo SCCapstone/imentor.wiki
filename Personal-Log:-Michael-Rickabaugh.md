@@ -1,3 +1,7 @@
+Week 2 (1-23-16)
+
+Started on the PIN generation side of the app, which, when completed, will assign randomly generated PINs to each listing. I've created a PIN generation function, and a function to verify uniqueness, as well as a list to log all generated PINs in use and stored these in a Javascript file in Scripts.
+
 Week 1 (1-15-16)
 
 Helped our new member get briefed on what we're doing and got his personal computer set up with VMware, Windows, and Visual Studio 2015. Getting ready to create a pin generation system for the app.
