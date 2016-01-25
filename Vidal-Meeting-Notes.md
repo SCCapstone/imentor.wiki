@@ -4,6 +4,8 @@ Ryan did not attend.
 
 Showed final to client after classes, got feedback.
 
+Start looking into testing frameworks.
+
 For next meeting:
 
 * demo
