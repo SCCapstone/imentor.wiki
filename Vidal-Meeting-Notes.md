@@ -1,3 +1,15 @@
+### Jan 25
+
+Ryan did not attend.
+
+Showed final to client after classes, got feedback.
+
+For next meeting:
+
+* demo
+* create feature Issues and associate with beta Milestone. 
+
+
 ### Nov 18
 
 Demo: deployed app, can login and create/edit/view listings.
