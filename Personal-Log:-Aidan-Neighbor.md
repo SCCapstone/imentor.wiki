@@ -1,3 +1,9 @@
+## Week of 1/25
+Held group meeting, decided integration of google calendar would streamline most of the app. This would also be a bonus for the teachers as this was not originally requested. Researched API for Calendar and embedding hangouts, discussed integration of calendar into new listing form, created new wireframes to help explain idea. Waiting on database issue to be fixed before proceeding.
+
+## Week of 1/18
+Tried to convert Login into angular, this was a failure. Addressed concerns regarding hangouts, integration and scope of project. Set meeting for group 1/25
+
 ## Week of 1/11
 
 Contacted new member and coordinated schedules for biweekly meeting,  set up first in person group meeting for 1/20, Troy has been added to facebook group. Changed bootstrap theme to one that is more legible due to angular conversion, began working on google external login using angular. Researched third party unit testing for angular, shared with group.
