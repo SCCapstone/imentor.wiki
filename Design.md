@@ -22,7 +22,7 @@ Anyone who first signs up will be set as a Student.
 
 **Mentor** 
 * Have their account elevated by the Administrator or Teacher.  
-* For a potential Mentor to get access to the Mentor role, he/she will need to “Apply to be a Mentor” on our site.  An email will be sent to the Administrator or a Teacher they can elevate the account to Mentor.  Once they are accepted, they will have access to “Apply for a Listing”.  
+* For a potential Mentor to get access to the Mentor role, he/she will need to “Apply to be a Mentor” on our site.  An email will be sent to the Administrator or a Teacher and they can choose elevate the account to Mentor once they feel comfortable.  Once they are accepted, they will have access to “Apply for a Listing”.  
 
 **Student**
 * Default role from any new users.  
