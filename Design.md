@@ -37,6 +37,7 @@ Anyone who first signs up will be set as a Student.
 
 ***
 
+###Old
 We decided to show the Teacher's view of the website since it will contain everything that the mentors see.  For a mentor login, we will disable components the mentors should not have access to.  
 
 ### Login
