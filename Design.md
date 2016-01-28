@@ -1,3 +1,42 @@
+###New Requirements (1/28/2016)
+
+### New Roles
+
+* Administrator
+* Teacher
+* Mentor
+* Student
+
+Anyone who first signs up will be set as a Student.  
+
+**Administrator**
+* We (or whoever takes over for us) will be responsible for creating the Admin accounts.  
+* Have access to a School’s group of emails and be able to set those accounts to a Teacher, Mentor, or Student.  
+* Have access to all of the same features a teacher has.
+
+**Teacher**
+* Will have their account elevated by the Administrator.  
+* Be able to set an account as a Mentor and Student.  If a Teacher’s account is no longer needed, it can be set to a Student account by the Administrator, restricting the access the account would have.  
+* Have access to create/edit/delete any listings and assign Mentors and Students to that listing.  
+* Responsible for creating the Hangout.
+
+**Mentor** 
+* Have their account elevated by the Administrator or Teacher.  
+* For a potential Mentor to get access to the Mentor role, he/she will need to “Apply to be a Mentor” on our site.  An email will be sent to the Administrator or a Teacher they can elevate the account to Mentor.  Once they are accepted, they will have access to “Apply for a Listing”.  
+
+**Student**
+* Default role from any new users.  
+* Have very limited access to the site.  
+* Only be able to see the Listings page and their Calendar.  
+* The Calendar page will be restricted by geolocation.  
+
+
+
+
+
+
+***
+
 We decided to show the Teacher's view of the website since it will contain everything that the mentors see.  For a mentor login, we will disable components the mentors should not have access to.  
 
 ### Login
