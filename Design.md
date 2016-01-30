@@ -32,7 +32,16 @@ Anyone who first signs up will be set as a Student.
 
 
 
+### Calendar Functionality
 
+* Integrating the calendar will take care of hangout integration and make appointments more manageable
+* Calendar is embedded based on the Teacher account. The teacher controls the calendar. A new listing input form should also include a redirect for the calendar page
+* App should pull up the calendar for all users with their individual invites listed
+
+
+### Possible bonus feature
+
+* Investigate if Google geolocation services can be used to restrict student access outside of schools. 
 
 
 ***
