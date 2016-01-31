@@ -1,3 +1,5 @@
+##Week of 2/1
+Discussed using geolocation to restrict student access and eliminate need for PIN generation. Added backend to Google Calendar integration but having problems embedded the calendar. Iframe not showing correctly. Will investigate another way. Google APIs also not working as advised. Researching this issue.
 ## Week of 1/25
 Held group meeting, decided integration of google calendar would streamline most of the app. This would also be a bonus for the teachers as this was not originally requested. Researched API for Calendar and embedding hangouts, discussed integration of calendar into new listing form, created new wireframes to help explain idea. Waiting on database issue to be fixed before proceeding.
 
