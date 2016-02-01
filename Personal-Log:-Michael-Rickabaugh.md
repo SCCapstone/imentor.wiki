@@ -1,3 +1,7 @@
+Week 3 (1-29-16)
+
+Continued working on the PIN generation methods. Transcribed from javascript to C# for placement in the controller and better compatibility with the app as a whole. Still testing. Also helped our new member get his correct email set up with GitHub, and he should be good to go for the project now.
+
 Week 2 (1-23-16)
 
 Started on the PIN generation side of the app, which, when completed, will assign randomly generated PINs to each listing. I've created a PIN generation function, and a function to verify uniqueness, as well as a list to log all generated PINs in use and stored these in a Javascript file in Scripts.
