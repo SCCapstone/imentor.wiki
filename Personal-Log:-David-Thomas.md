@@ -1,4 +1,8 @@
 **Week of 1/17/2016:** 
+* Continued working on Listings page.  Got "Cards" working along with the filtering.
+* Redefined the roles of the users and how they will be used within the website.
+
+**Week of 1/17/2016:** 
 * Continued working on Listings page.  Got some very basic filtering in and explored different avenues for achieving the visual style we want.
 
 **Week of 1/10/2016:** 
