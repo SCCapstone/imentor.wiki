@@ -1,4 +1,17 @@
+**Week of 01/31/16**
 
+**Week of 01/24/16**
+* Redoing the database
+* Research on incorporating Google Calendar with our web app
+
+**Week of 01/17/16**
+* Began redoing the database
+* We had two databases that were being written to inconsistently (and charging me twice)
+* Redid the subscription and recreated a proper (single) database to get more consistent results
+* This includes the redeployment of the Web app
+
+**Week of 01/10/16**
+* Nothing
 
 **Week of 11/22/15**
 * Thanksgiving
