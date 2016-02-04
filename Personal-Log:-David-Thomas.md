@@ -1,4 +1,7 @@
-**Week of 1/17/2016:** 
+**Week of 1/31/2016:** 
+* Added modals for creating a listing and seeing the detailed listing.
+
+**Week of 1/24/2016:** 
 * Continued working on Listings page.  Got "Cards" working along with the filtering.
 * Redefined the roles of the users and how they will be used within the website.
 
