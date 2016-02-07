@@ -1,3 +1,7 @@
+Week 4 (2-6-16)
+
+Still continuing to work out the bugs with the PIN generation. Also trying to help get the calendar up and running. Will hopefully have a breakthrough in the next week and have something substantial to commit (we are going to have a meeting and discuss how we plan to move forward).
+
 Week 3 (1-29-16)
 
 Continued working on the PIN generation methods. Transcribed from javascript to C# for placement in the controller and better compatibility with the app as a whole. Still testing. Also helped our new member get his correct email set up with GitHub, and he should be good to go for the project now.
