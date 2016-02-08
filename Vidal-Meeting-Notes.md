@@ -1,3 +1,15 @@
+### Feb 8
+
+Added features to [wiki page](https://github.com/SCCapstone/imentor/wiki/Design) instead of Issues.
+
+Started with unittests. No work on integration testing. 
+
+For next meeting:
+
+* move features to Issues
+* Demo
+* Implement pages for the various roles: CRUD hangouts
+
 ### Jan 25
 
 Ryan did not attend.
@@ -70,4 +82,3 @@ For next meeting:
 
 * Rough design milestone.
 * Decide on a technology, do tutorial.
-
