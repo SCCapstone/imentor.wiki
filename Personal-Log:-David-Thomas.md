@@ -1,3 +1,6 @@
+**Week of 2/7/2016:** 
+* Fixed issues with live site.
+
 **Week of 1/31/2016:** 
 * Added modals for creating a listing and seeing the detailed listing.
 
