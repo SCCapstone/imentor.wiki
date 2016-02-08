@@ -1,5 +1,7 @@
 ### Feb 8
 
+Troy dropped the class.
+
 Added features to [wiki page](https://github.com/SCCapstone/imentor/wiki/Design) instead of Issues.
 
 Started with unittests. No work on integration testing. 
