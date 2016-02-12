@@ -1,3 +1,7 @@
+Week 5 (2-12-16)
+
+PIN generation suspended indefinitely, switched to "Agenda" (simplified calendar). Committed 4 new files including AgendaModel, and alternative AgendaModel (Agenda2Model), AgendaContext, and AgendaController.
+
 Week 4 (2-6-16)
 
 Still continuing to work out the bugs with the PIN generation. Also trying to help get the calendar up and running. Will hopefully have a breakthrough in the next week and have something substantial to commit (we are going to have a meeting and discuss how we plan to move forward).
