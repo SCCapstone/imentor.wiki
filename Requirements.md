@@ -1,6 +1,6 @@
 # Requirements
 
-#Updated
+##Updated
 
 * Ability to post, save, edit, view and apply for listings.
 * Calendar or agenda view to see events at a glance of filled listings
@@ -8,6 +8,7 @@
 * Use google login
 * Integration of google hangouts
 * (Bonus feature, restrict student access to hangouts somehow. Considering Geolocation restriction)
+
 ###Login view as seen by all users
 
 ![](https://cloud.githubusercontent.com/assets/6343448/10153444/5e57ef4c-662a-11e5-975d-ba920ce832aa.png)
