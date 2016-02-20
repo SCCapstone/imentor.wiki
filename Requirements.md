@@ -1,6 +1,13 @@
 # Requirements
-###Note: some of these requirements have been scrapped after an additional meeting with the client.Those that have been changed have been marked with a strikethrough
 
+#Updated
+
+* Ability to post, save, edit, view and apply for listings.
+* Calendar or agenda view to see events at a glance of filled listings
+* Different levels of accounts to control access to features
+* Use google login
+* Integration of google hangouts
+* (Bonus feature, restrict student access to hangouts somehow. Considering Geolocation restriction)
 ###Login view as seen by all users
 
 ![](https://cloud.githubusercontent.com/assets/6343448/10153444/5e57ef4c-662a-11e5-975d-ba920ce832aa.png)
@@ -84,10 +91,8 @@
 *when email address is registered with app, verification mechanism to ensure teacher or mentor needs to be in place
 
 3. Create separate teacher new listing page, ensure google hangout URL can be stored in form for teacher view only. 
-4. Create a PIN generation mechanism for teacher to display and distribute to students to join hangout
-5. Have a PIN input page that redirects to google hangouts
-6. Import profile page information from google. Mentor profile page top quarter will have photo and contact info, remainder is ongoing projects
-7. Teacher should be able to see mentor profile page, ensures hangout is with same individual as profile.
+
+
 
 
 
