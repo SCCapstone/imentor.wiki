@@ -1,3 +1,14 @@
+##Week of 2/22
+Put in modal for event to pop up on click with hangout button. Ensure this redirects as expected. Fix events not pulling in after hangouts are in.
+
+##Week of 2/15
+
+Calendar is not pulling in events from database as it should, this works for every other aspect of the app so far just not this one. In the meantime, hardcoding event as this does push to array as expected. Researching hangout integration.
+
+##Week of 2/8
+
+Worked on calendar. It finally renders after fixing scripting errors.
+
 ##Week of 2/1
 Discussed using geolocation to restrict student access and eliminate need for PIN generation. Added backend to Google Calendar integration but having problems embedded the calendar. Iframe not showing correctly. Will investigate another way. Google APIs also not working as advised. Researching this issue.
 ## Week of 1/25
