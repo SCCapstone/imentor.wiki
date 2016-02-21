@@ -1,3 +1,7 @@
+Week 6 (2-20-16)
+
+Earlier in the week, the Agenda was changed back to a full calendar. Working on populating the calendar with Listings associated with the logged in user.
+
 Week 5 (2-12-16)
 
 PIN generation suspended indefinitely, switched to "Agenda" (simplified calendar). Committed 4 new files including AgendaModel, and alternative AgendaModel (Agenda2Model), AgendaContext, and AgendaController.
