@@ -2,7 +2,7 @@
 
 Ryan did not attend.
 
-Demo: shows calendar with StartHangout button. 
+Demo: shows calendar with StartHangout button. Good progress has been made.
 
 [youtube hangout tutorial](https://www.youtube.com/watch?v=Al4SbeVyLm4&ab_channel=AllenFirstenberg)
 
