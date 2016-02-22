@@ -1,3 +1,15 @@
+### Feb 22
+
+Ryan did not attend.
+
+Demo: shows calendar with StartHangout button. 
+
+[youtube hangout tutorial](https://www.youtube.com/watch?v=Al4SbeVyLm4&ab_channel=AllenFirstenberg)
+
+For next meeting:
+
+* demo: beta
+
 ### Feb 8
 
 Troy dropped the class.
