@@ -1,3 +1,7 @@
+**Week of 2/14/2016:** 
+* Got Listing management pages ready for beta.
+* Got home page ready for beta.
+
 **Week of 2/7/2016:** 
 * Fixed issues with live site.
 
