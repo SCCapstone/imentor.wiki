@@ -1,5 +1,5 @@
 ##Week of 2/22
-Put in modal for event to pop up on click with hangout button. Ensure this redirects as expected. Fix events not pulling in after hangouts are in.
+Put in modal for event to pop up on click with hangout button. Ensure this redirects as expected. Fix events not pulling in after hangouts are in. Created Hangout app, teachers are able to start a hangout within our app still working on retrieving url. Calendar is not redirecting to page on click events, gives showstopper. Events are disappearing on month change, looking at a fix.
 
 ##Week of 2/15
 
