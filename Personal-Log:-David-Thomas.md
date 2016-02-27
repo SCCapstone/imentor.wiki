@@ -1,3 +1,8 @@
+**Week of 2/21/2016:** 
+* Got User management page ready for beta.
+* Started a new Listing page.  It's going to be sweeeeet.
+* Lots of bug fixes
+
 **Week of 2/14/2016:** 
 * Got Listing management pages ready for beta.
 * Got home page ready for beta.
