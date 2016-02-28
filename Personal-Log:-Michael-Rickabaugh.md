@@ -1,3 +1,7 @@
+Week 7 (2-27-16)
+
+Working on behavioral testing. Got Selenium Web Driver installed into the project and wrote some simple test scripts that work! Selenium looks to be my niche, so I'm going to focus on writing test scripts moving forward.
+
 Week 6 (2-20-16)
 
 Earlier in the week, the Agenda was changed back to a full calendar. Working on populating the calendar with Listings associated with the logged in user.
