@@ -1,3 +1,11 @@
+Week 9 (3-10-16)
+
+Spring Break. Small tweaks to Behavioral Tests.
+
+Week 8 (3-5-16)
+
+Behavioral testing now covers all pages and runs within the project file structure. Tests successfully navigate between pages and verify that key elements have loaded.
+
 Week 7 (2-27-16)
 
 Working on behavioral testing. Got Selenium Web Driver installed into the project and wrote some simple test scripts that work! Selenium looks to be my niche, so I'm going to focus on writing test scripts moving forward.
