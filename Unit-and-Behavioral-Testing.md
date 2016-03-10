@@ -11,12 +11,7 @@ https://www.airpair.com/angularjs/posts/testing-angular-with-karma
 
 ## Behavioral Testing
 
-We plan to use Selenium for behavioral testing. Specifically, we will be trying the Selenium Integrated Development Environment (Selenium IDE) which is a Firefox Plugin, to generate test scripts for the code, and also use the Selenium Web-Driver to execute tests since it is compatible with Google Chrome and Internet Explorer (our primary browsers we are developing for).
-
-Testing methodology is subject to adapt to specific needs as they arise. Two guides we plan to be following have been posted below.
-
-Selenium IDE example use:
-http://www.guru99.com/first-selenium-test-script.html
+We have used Selenium Webdriver for Behavioral Testing. Selenium allows us to simulate a user accessing the website, seeing specific elements, and making actions, covering all our fundamental goals for behavioral testing. Tests have been divided into three functions, each simulating a sequence of smaller test assertions in a reasonable order emulating a real user's navigation patterns. These functions cover all of the pages, test each page for essential elements and text, and all sequences start from the homepage, demonstrating realistic navigability.
 
 Selenium Web-Driver example use:
 http://www.guru99.com/first-webdriver-script.html
