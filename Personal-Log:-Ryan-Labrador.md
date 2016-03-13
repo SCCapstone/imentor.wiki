@@ -1,4 +1,18 @@
+**Week of 03/13/16**
+* Coding unit tests
+
+**Week of 03/06/16**
+* Began researching unit testing in Visual Studio
+* Testing other methods of unit testing with different languages (SQLUnit with SQL, Jasmine with JavaScript, etc.)
+* Began coding unit tests
+
+**Week of 02/28/16**
+**Week of 02/21/16**
+**Week of 02/14/16**
+**Week of 02/07/16**
+
 **Week of 01/31/16**
+* Basic research for future features
 
 **Week of 01/24/16**
 * Redoing the database
