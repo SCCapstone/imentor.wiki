@@ -1,13 +1,6 @@
 ## Unit Testing
 
-Resharper and NUnit are listed to be the best frameworks that integrate with VS available so we're going to try using that. A simple unit test has been written and is located here:
-
-* https://github.com/SCCapstone/imentor/tree/master/UnitTests
-
-In addition, we are also investigating Karma, a testing environment designed specifically for AngularJS. Karma is the test runner used by Google, and supports a wide variety of user generated unit tests.
-
-More information on Karma:
-https://www.airpair.com/angularjs/posts/testing-angular-with-karma
+We are using the built-in unit testing tools inside Visual Studio for testing the functions used to access the database and display the information. Each function will be tested to make sure that it is properly manipulating the data in the database and returning the expected values back. All tests will be ran inside Visual Studio using the test explorer. 
 
 ## Behavioral Testing
 
