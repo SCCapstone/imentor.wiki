@@ -7,8 +7,11 @@
 * Began coding unit tests
 
 **Week of 02/28/16**
+
 **Week of 02/21/16**
+
 **Week of 02/14/16**
+
 **Week of 02/07/16**
 
 **Week of 01/31/16**
