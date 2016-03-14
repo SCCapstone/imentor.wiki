@@ -1,3 +1,10 @@
+**Week of 3/6/2016:** 
+* Spring Break
+* Had a baby
+
+**Week of 2/28/2016:** 
+* Added a bunch of features making the website ready for beta.
+
 **Week of 2/21/2016:** 
 * Got User management page ready for beta.
 * Started a new Listing page.  It's going to be sweeeeet.
