@@ -1,5 +1,7 @@
 ### March 14
 
+Showed it to client who said it looks good.
+
 Not much new since beta check.
 
 ### Feb 22
