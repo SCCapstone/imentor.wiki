@@ -1,3 +1,7 @@
+### March 14
+
+Not much new since beta check.
+
 ### Feb 22
 
 Ryan did not attend.
