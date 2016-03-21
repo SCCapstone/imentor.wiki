@@ -1,3 +1,10 @@
+**Week of 3/20/2016:** 
+* Add days of the week frequency support.
+
+**Week of 3/13/2016:** 
+* Added Time support. 
+* Improved AddParticipant modal to include a check box list of the users making it easier to add multiple users simultaneously. 
+
 **Week of 3/6/2016:** 
 * Spring Break
 * Had a baby
