@@ -1,3 +1,6 @@
+##Week of 3/14
+Putting in a google api helper, integrating google calendar with current calendar, generated API key in developer console to pull in private data. Working on limiting events by logged in user. Will return to hangouts next week.
+
 ##Week of 3/7
 Spring break, took a breather. Did email site to client for feedback. Will share with team upon receipt.
 
