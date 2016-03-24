@@ -1,6 +1,7 @@
 **Week of 3/20/2016:** 
 * Add days of the week frequency support.
 * Added the ability for mentors to apply for listings
+* Removed the "Add Participant" button in favor for an "edit" button that opens the modal.
 
 **Week of 3/13/2016:** 
 * Added Time support. 
