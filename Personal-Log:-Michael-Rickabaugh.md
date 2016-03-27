@@ -1,3 +1,7 @@
+Week 11 (3-25-16)
+
+Just helping my teammates however I can in finalizing Release Candidate 1.0. Specifically trying to get our hangout integration to work both ways within the app itself (previously, a hangout can be created and launched in app, but invitations and joining would go through the google account).
+
 Week 10 (3-16-16)
 
 A bug was discovered with the tests when run on remote machines (not all recognize the driver). Working on a workaround to make them universally compatible and to determine what is obscuring the Chrome driver file.
