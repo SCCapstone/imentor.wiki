@@ -1,3 +1,7 @@
+Week 10 (3-16-16)
+
+A bug was discovered with the tests when run on remote machines (not all recognize the driver). Working on a workaround to make them universally compatible and to determine what is obscuring the Chrome driver file.
+
 Week 9 (3-10-16)
 
 Spring Break. Small tweaks to Behavioral Tests.
