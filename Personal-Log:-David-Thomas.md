@@ -1,5 +1,6 @@
 **Week of 3/27/2016:** 
-* Continued work on adding new listings.
+* Finished work on adding new listings.
+* Began work on Search Bar.
 
 **Week of 3/20/2016:** 
 * Add days of the week frequency support.
