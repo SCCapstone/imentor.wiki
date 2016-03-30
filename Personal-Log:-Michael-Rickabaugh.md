@@ -1,3 +1,7 @@
+Week 12 (3-30-16)
+
+Today marks the due date of release candidate 1.0. I have been tasked with sweeping the app for unknown bugs (David and Aidan already identified a few). My findings have been added to the issues. Apart from the currently open issues, the website appears to be stable and functional.
+
 Week 11 (3-25-16)
 
 Just helping my teammates however I can in finalizing Release Candidate 1.0. Specifically trying to get our hangout integration to work both ways within the app itself (previously, a hangout can be created and launched in app, but invitations and joining would go through the google account).
