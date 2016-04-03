@@ -1,3 +1,8 @@
+##Week of 3/28
+Began inclusion of the xml file, won't publish. Worked on calendar frequency showing up, potential bug with fullcalendar addEventSource. Calendar events started disappearing again, fixed that. Working on finishing up hangouts for release, finally fixed the OAuth2.0 conflict, added javascript file for hangouts since google is particular and does not like our angular files.
+
+##Week of 3/21
+Pushed google calendar integration back, receiving error 400 and no documentation why, will revisit after other issues are fixed. 
 ##Week of 3/14
 Putting in a google api helper, integrating google calendar with current calendar, generated API key in developer console to pull in private data. Working on limiting events by logged in user. Will return to hangouts next week.
 
