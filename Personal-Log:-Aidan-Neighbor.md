@@ -1,3 +1,6 @@
+##Week of 4/4
+
+
 ##Week of 3/28
 Began inclusion of the xml file, won't publish. Worked on calendar frequency showing up, potential bug with fullcalendar addEventSource. Calendar events started disappearing again, fixed that. Working on finishing up hangouts for release, finally fixed the OAuth2.0 conflict, added javascript file for hangouts since google is particular and does not like our angular files. Added README file for testers to have access.
 
