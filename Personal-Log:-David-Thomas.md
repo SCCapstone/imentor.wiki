@@ -1,6 +1,14 @@
+**Week of 4/3/2016:** 
+* Finished hooking up Student/Mentor Hangout button 
+* Released RC1
+
 **Week of 3/27/2016:** 
 * Finished work on adding new listings.
-* Began work on Search Bar.
+* Finished Search Bar
+* Finished Sorting
+* Finished Upcoming Events
+* Several bug fixes
+
 
 **Week of 3/20/2016:** 
 * Add days of the week frequency support.
