@@ -8,7 +8,7 @@ We have used Selenium Webdriver for Behavioral Testing. Selenium allows us to si
 
 NOTE: A trivial bug was discovered when it comes to running the Selenium tests on machines other than the origin one. This has been determined to be an issue with the chromedriver.exe file not being recognized (even after including the file in the project, and using implicit and explicit file paths). The file itself can be re-downloaded on any machine and should run with the code provided. Screenshots will be provided of the tests running to completion on the origin machine. Questions can be directed at myself, Michael Rickabaugh (I handled behavioral testing for the app).
 
-
+![](https://github.com/SCCapstone/imentor/issues/76)
 
 Selenium Web-Driver example use:
 http://www.guru99.com/first-webdriver-script.html
