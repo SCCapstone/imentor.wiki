@@ -10,5 +10,7 @@ NOTE: A trivial bug was discovered when it comes to running the Selenium tests o
 
 ![](https://cloud.githubusercontent.com/assets/12075998/14327468/6aa58748-fc00-11e5-8e36-373317c15d3e.png)
 
+As evident above, three instances of the driver are opened (automatically via command prompt), the testing sequences run, and they succeed.
+
 Selenium Web-Driver example use:
 http://www.guru99.com/first-webdriver-script.html
