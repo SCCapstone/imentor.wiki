@@ -1,6 +1,7 @@
 **Week of 4/3/2016:** 
 * Finished hooking up Student/Mentor Hangout button 
 * Released RC1
+* Bugs fixed this week: 3
 
 **Week of 3/27/2016:** 
 * Finished work on adding new listings.
