@@ -1,8 +1,10 @@
+**Week of 4/10/2016:** 
+
 **Week of 4/3/2016:** 
 * Finished hooking up Student/Mentor Hangout button 
 * Released RC1
 * Added check box for "show only assigned listings" for students
-* Bugs fixed this week: 9
+* Bugs fixed this week: 10
 
 **Week of 3/27/2016:** 
 * Finished work on adding new listings.
