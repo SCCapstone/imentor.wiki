@@ -1,6 +1,7 @@
 **Week of 4/10/2016:** 
 * Added StudentView page
 * Added About page
+* Redid the log in pages to fit the website style
 * Bugs fixed this week: 4
 
 **Week of 4/3/2016:** 
