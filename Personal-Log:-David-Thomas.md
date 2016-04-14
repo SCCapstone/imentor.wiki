@@ -1,7 +1,7 @@
 **Week of 4/10/2016:** 
 * Added StudentView page
 * Added About page
-* Bugs fixed this week: 2
+* Bugs fixed this week: 4
 
 **Week of 4/3/2016:** 
 * Finished hooking up Student/Mentor Hangout button 
