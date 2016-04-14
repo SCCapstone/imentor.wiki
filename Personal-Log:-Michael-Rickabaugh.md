@@ -1,3 +1,7 @@
+Week 13 (4-7-16)
+
+Tweaks to my behavioral tests with regards to aesthetic updates. Shifting to testing Ortho group's project.
+
 Week 12 (3-30-16)
 
 Today marks the due date of release candidate 1.0. I have been tasked with sweeping the app for unknown bugs (David and Aidan already identified a few). My findings have been added to the issues. Apart from the currently open issues, the website appears to be stable and functional.
