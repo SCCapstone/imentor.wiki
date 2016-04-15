@@ -2,6 +2,9 @@
 * Added StudentView page
 * Added About page
 * Redid the log in pages to fit the website style
+* Added profile page
+* Added selectable icons on the user edit page
+* Redid the View Applicants to be with the participants on a listing.
 * Bugs fixed this week: 8
 
 **Week of 4/3/2016:** 
