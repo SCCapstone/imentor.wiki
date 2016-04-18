@@ -1,3 +1,8 @@
+##Week of 4/18
+##Week of 4/11
+Continued to communicate new changes with client, added more filters and icons, researched a different way to fix duration on calendar and started recording video for about page.
+
+
 ##Week of 4/4
 Emailed client about RC 1.0, let testers in group know to test the ortho app, working on fixing bugs. Google hangouts does not link the retrieved URL to the listing and won't work with anything other than html and javascript per google. David worked on a fix around this problem until further investigation can make this process more automated
 
