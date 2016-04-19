@@ -1,3 +1,7 @@
+**Week of 4/17/2016:** 
+* Added Age Groups and filters
+* Improved listing cards
+
 **Week of 4/10/2016:** 
 * Added StudentView page
 * Added About page
