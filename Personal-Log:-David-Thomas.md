@@ -3,7 +3,7 @@
 * Improved listing cards
 * Limited access to pages based on user role
 * Added a new Role: Read Only.  New users are assigned to this role.
-* Bugs fixed this week: 4
+* Bugs fixed this week: 7
 
 **Week of 4/10/2016:** 
 * Added StudentView page
