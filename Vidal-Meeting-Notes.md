@@ -1,6 +1,15 @@
+### April 25
+
+Mike and Ryan did not attend.
+
+Lots of new features added. App looks good. 
+
+I received a good review from Matt (client).
+
+
 ### April 11
 
-Demo. Have RC1 functionaility.
+Demo. Have RC1 functionality.
 
 
 
