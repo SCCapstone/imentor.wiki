@@ -1,5 +1,5 @@
 ##Week of 4/25
-Client meeting set for 4/26. Awaiting class demo
+Client meeting set for 4/26. Awaiting class demo, made repo public
 ##Week of 4/18
 Made tutorial video, made about page,made help page, contacted client about changes and the about page link. 
 ##Week of 4/11
