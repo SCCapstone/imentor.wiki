@@ -1,3 +1,0 @@
-Hangout API Key 
-
-AIzaSyB2_Se7hGgCqpwNi4pTgeI0wnHvOZ9i58Y
