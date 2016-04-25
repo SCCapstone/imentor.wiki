@@ -1,5 +1,7 @@
+##Week of 4/25
+Client meeting set for 4/26. Awaiting class demo
 ##Week of 4/18
-Made tutorial video, made about page, contacted client about changes and the about page link. 
+Made tutorial video, made about page,made help page, contacted client about changes and the about page link. 
 ##Week of 4/11
 Continued to communicate new changes with client, added more filters and icons, researched a different way to fix duration on calendar and started recording video for about page.
 
