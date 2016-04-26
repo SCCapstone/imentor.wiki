@@ -1,3 +1,7 @@
+**Week of 4/24/2016:** 
+* Release week
+* Bugs fixed this week: 2
+
 **Week of 4/17/2016:** 
 * Added Age Groups and filters
 * Improved listing cards
