@@ -1,36 +1,49 @@
 **Week of 04/24/16**
+* Database management
 
 **Week of 04/17/16**
+* Database management
 
 **Week of 04/10/16**
+* Database management
 
 **Week of 04/03/16**
+* Database management
 * Coding unit tests
 * Quality Assurance
 
 **Week of 03/27/16**
+* Database management
 * Coding unit tests
 
 **Week of 03/20/16**
+* Database management
 * Coding unit tests
 
 **Week of 03/13/16**
+* Database management
 * Coding unit tests
 
 **Week of 03/06/16**
+* Database management
 * Began researching unit testing in Visual Studio
 * Testing other methods of unit testing with different languages (SQLUnit with SQL, Jasmine with JavaScript, etc.)
 * Began coding unit tests
 
 **Week of 02/28/16**
+* Database management
 
 **Week of 02/21/16**
+* Database management
 
 **Week of 02/14/16**
+* Database management
 
 **Week of 02/07/16**
+* Database management
 
 **Week of 01/31/16**
+* Database management
 * Basic research for future features
 
 **Week of 01/24/16**
@@ -44,7 +57,7 @@
 * This includes the redeployment of the Web app
 
 **Week of 01/10/16**
-* Nothing
+* Database management
 
 **Week of 11/22/15**
 * Thanksgiving
