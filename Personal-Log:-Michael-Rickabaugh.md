@@ -1,3 +1,7 @@
+Week 15 (4-22-16)
+
+Concluded Ortho tests (Was able to find 3 distinct issues with screenshots after multiple full sweeps of their site). Testing our site daily as aesthetic changes/improvements go up. Maintaining dialogue with group to help with whatever issues I can.
+
 Week 14 (4-14-16)
 
 Still testing Ortho.
