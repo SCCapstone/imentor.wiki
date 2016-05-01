@@ -1,6 +1,7 @@
 **Week of 4/24/2016:** 
 * Release week
-* Bugs fixed this week: 2
+* Calendar now shows events per day instead of time frame.
+* Bugs fixed this week: 4
 
 **Week of 4/17/2016:** 
 * Added Age Groups and filters
