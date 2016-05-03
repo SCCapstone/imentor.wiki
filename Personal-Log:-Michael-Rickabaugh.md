@@ -1,6 +1,6 @@
 Week 16 (4-29-16)
 
-Continuing the below responsibilities until demo day.
+Continuing the below responsibilities until demo day. This will be my last log, as the app is finished and about ready for the demo.
 
 Week 15 (4-22-16)
 
