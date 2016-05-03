@@ -1,3 +1,8 @@
+**Week of 5/1/2016:** 
+* Presentation week
+* Fixed the flashing issue on the student view page
+* Bugs fixed this week: 3
+
 **Week of 4/24/2016:** 
 * Release week
 * Calendar now shows events per day instead of time frame.
